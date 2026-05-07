@@ -2,13 +2,13 @@
 [![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-00A6D6)](https://wazuh.com/)
 [![Suricata](https://img.shields.io/badge/Suricata-IDS-EF3B2D)](https://suricata.io/)
 
-# 🔍 Wazuh SIEM — Suricata IDS Integration
+# Wazuh SIEM — Suricata IDS Integration
 
 > **Network Intrusion Detection with Suricata integrated into Wazuh SIEM** | Real-time threat detection, automated blocking & active response
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Architecture](#architecture)
@@ -212,7 +212,7 @@ nmap -sS --script=vuln <VICTIM_IP>
 
 **Total alerts generated:** 3,539 hits
 
-✅ **Result:** Suricata successfully detected the NMAP scan and Wazuh correlated multiple alert types from both network (Suricata) and application (Apache) layers.
+- **Result:** Suricata successfully detected the NMAP scan and Wazuh correlated multiple alert types from both network (Suricata) and application (Apache) layers.
 
 ---
 
@@ -434,7 +434,7 @@ python3 goldeneye.py http://<VICTIM_IP>           # HTTP DoS
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
