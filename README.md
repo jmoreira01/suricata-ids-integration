@@ -1,5 +1,4 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CESAE Digital](https://img.shields.io/badge/CESAE-Digital-blue)](https://www.cesae.pt/)
 [![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-00A6D6)](https://wazuh.com/)
 [![Suricata](https://img.shields.io/badge/Suricata-IDS-EF3B2D)](https://suricata.io/)
 
@@ -441,4 +440,4 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ---
 
-*Developed as part of DETECT Cybersecurity Training Program | CESAE Digital*
+*All attack simulations conducted in isolated lab environments.*
